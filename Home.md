@@ -4,5 +4,5 @@ Upcoming features wishlist:
  - Transposition tables
  - Check extensions/Singular extensions
  - UCI protocol support
- - PGN support
+ - Full PGN support
  - Permanent brain
