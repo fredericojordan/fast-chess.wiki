@@ -6,3 +6,4 @@ Upcoming features wishlist:
  - UCI protocol support
  - Full PGN support
  - Permanent brain
+ - Analysis mode
