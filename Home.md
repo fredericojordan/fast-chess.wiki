@@ -1,4 +1,7 @@
-Upcoming features wishlist:
+Currently working on:
+ - Implementing full features for macOS
+
+Feature wishlist:
  - Endgame tablebases
  - Null-move pruning
  - Transposition tables
