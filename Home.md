@@ -6,6 +6,7 @@ Feature wishlist:
  - Null-move pruning
  - Transposition tables
  - Check extensions/Singular extensions
+ - Analysis persistence
  - UCI protocol support
  - Full PGN support
  - Permanent brain
