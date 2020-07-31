@@ -1,8 +1,8 @@
 Currently working on:
- - Implementing full features for macOS
+ - Endgame tablebases
+ - Lichess bot
 
 Feature wishlist:
- - Endgame tablebases
  - Null-move pruning
  - Transposition tables
  - Check extensions/Singular extensions
